@@ -1,11 +1,11 @@
 ![NodeORM cover](https://raw.githubusercontent.com/obaydmerz/nodeorm/master/docs/cover.png)
-# NodeORM - A laravel-like database management library for nodejs
+
 
 NodeORM is a lightweight and flexible Object-Relational Mapping (ORM) library for Node.js applications inspired by `Laravel`'s one. It provides a seamless interface between JavaScript objects and relational databases, making it easier for developers to interact with their databases using familiar JavaScript syntax.
 
 It simplifies and streamlines the process of working with relational databases, making database interactions more intuitive and developer-friendly. It empowers developers to focus on building robust applications without worrying about the complexities of database management. Whether you are working with MySQL, SQLite, or custom database solutions, NodeORM offers a seamless and consistent interface for your database needs.
 
-## Installation
+# Installation
 
 It's heavily recommended to install from github to get latest changes.
 
@@ -19,7 +19,7 @@ However, for most stable builds you could use npm.
 npm install @obayd/nodeorm
 ```
 
-## Keyfeatures
+# Keyfeatures
 
 - **Database Agnostic:** NodeORM supports multiple database drivers, including MySQL, SQLite, and custom raw function drivers, allowing users to work with their preferred databases.
 
@@ -47,11 +47,11 @@ npm install @obayd/nodeorm
 
 - _And much other stuff..._
 
-## Driver Usage
+# Driver Usage
 NodeORM will choose the best library to connect to MySQL server.
 Consider this little example.
 
-### MySQL Usage
+## MySQL Usage
 
 | Condition                                         | Library Used                   |
 |---------------------------------------------------|--------------------------------|
@@ -67,7 +67,7 @@ Consider this little example.
 | Using env and `DB_LIBRARY` is set to `xxx`        | `xxx`                          |
 
 
-### SQLite Usage
+## SQLite Usage
 
 | Condition                                           | Library Used                     |
 |-----------------------------------------------------|----------------------------------|
@@ -78,7 +78,7 @@ Consider this little example.
 | Using env and `DB_LIBRARY` is set to `sqlite3`      | `sqlite3`                        |
 | Using env and `DB_LIBRARY` is set to `xxx`          | `xxx`                            |
 
-## Examples
+# Examples
 
 Let's assume that we have the following MySQL structure.
 
@@ -188,7 +188,7 @@ _Changes in database:_
 ##### [HeidiSQL](https://github.com/HeidiSQL/HeidiSQL) is used to show database changes, consider supporting it.
 
 
-#### Multi-support
+# Multi-support
 NodeORM features accessing and managing other types of databases like sqlite.
 
 
@@ -208,7 +208,7 @@ class Test extends Model {}
 
 **_Easy, isn't it?_**
 
-### Read more
+# Read more
 
 For more information and advanced usage, check out the [NodeORM Wiki](https://github.com/obaydmerz/nodeorm/wiki)
 
